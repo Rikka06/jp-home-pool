@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "0 1 * * *"   # 09:00 Asia/Shanghai
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["generate_pool.py", ".github/workflows/daily.yml"]
 permissions:
   contents: write
 jobs:
@@ -14,7 +17,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
-      - run: python3 generate_pool.py
+      - name: get mihomo for delay test
+        run: |
+          curl -sL -o mihomo.gz https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-amd64-compatible-v1.19.35.gz
+          gzip -dc mihomo.gz > mihomo && chmod +x mihomo
+      - run: MIHOMO_BIN=$PWD/mihomo python3 generate_pool.py
       - name: commit if changed
         run: |
           git config user.name "pool-bot"
