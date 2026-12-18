@@ -13,7 +13,7 @@ from datetime import datetime, timezone, timedelta
 
 import yaml
 
-EXCLUDE_IPS = {"60.126.217.205"}  # measured IPPure risk 78% on 2026-12-18
+EXCLUDE_IPS = set()  # no blacklist: reputation ranking only
 RESIDENTIAL = ["softbank", "kddi", "jcom", "optage", "chubu", "ntt", "cable tv",
                "arteria", "biglobe", "nuro", "ocn", "plala", "eo", "commufa"]
 DATACENTER = ["amazon", "google", "microsoft", "oracle", "digitalocean",
