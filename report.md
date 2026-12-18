@@ -1,22 +1,18 @@
 # JP home pool report
 
-Updated: 2026-12-18 12:10 CST
+Updated: 2026-12-18 12:14 CST
 
 | # | node | IP | ISP | sessions | ping | delay_ms | reputation |
 |---|---|---|---|---|---|---|---|
-| 1 | vpn555001308 | 119.83.31.89 | TOKAI Communications Corporation | 2 | 3 | 1348 | 75.0 |
-| 2 | vpn414557377 | 119.245.79.18 | NTT PC Communications, Inc. | 10 | 9 | 1391 | 70.1 |
-| 3 | vpn870799933 | 121.81.4.205 | OPTAGE Inc. | 51 | 4 | 1363 | 69.3 |
-| 4 | vpn656198840 | 219.28.159.229 | SoftBank Mobile Corp. | 21 | 3 | 1407 | 67.1 |
-| 5 | vpn277515539 | 106.136.100.245 | KDDI CORPORATION | 3 | 5 | 1657 | 65.1 |
-| 6 | vpn591283439 | 210.194.189.199 | JCOM Co., Ltd. | 24 | 17 | 1558 | 63.0 |
-| 7 | vpn444184251 | 60.108.64.157 | SoftBank Mobile Corp. | 28 | 13 | 1519 | 62.8 |
-| 8 | vpn239399759 | 49.250.188.175 | JCOM Co., Ltd. | 33 | 38 | 1554 | 62.6 |
-| 9 | vpn706828378 | 106.161.41.4 | KDDI CORPORATION | 36 | 2 | 1308 | 61.9 |
-| 10 | vpn557548319 | 118.104.229.8 | Chubu Telecommunications Co.,Inc. | 36 | 11 | 1369 | 61.7 |
-| 11 | vpn802766799 | 175.128.95.93 | KDDI CORPORATION | 26 | 23 | 1475 | 56.5 |
-| 12 | vpn732597464 | 203.180.76.87 | Internet Initiative Japan Inc. | 11 | 15 | 1530 | 56.2 |
-| 13 | vpn585060299 | 115.37.12.17 | Chubu Telecommunications Co.,Inc. | 57 | 11 | 1363 | 54.2 |
-| 14 | vpn882137641 | 125.55.149.142 | KDDI CORPORATION | 56 | 13 | 1455 | 54.1 |
-| 15 | vpn471339954 | 119.238.22.178 | BIGLOBE Inc. | 74 | 11 | 1392 | 49.4 |
-| 16 | vpn805947412 | 219.101.23.84 | Community Network Center Inc. | 51 | 8 | 1425 | 45.2 |
+| 1 | vpn414557377 | 119.245.79.18 | NTT PC Communications, Inc. | 10 | 9 | 1249 | 70.7 |
+| 2 | vpn825915245 | 114.182.32.198 | NTT DOCOMO BUSINESS,Inc. | 12 | 10 | 1217 | 69.8 |
+| 3 | vpn732597464 | 203.180.76.87 | Internet Initiative Japan Inc. | 11 | 15 | 1623 | 55.8 |
+| 4 | vpn277515539 | 106.136.100.245 | KDDI CORPORATION | 3 | 5 | 1666 | 53.0 |
+| 5 | vpn339013576 | 153.134.150.194 | NTT DOCOMO BUSINESS,Inc. | 54 | 38 | 1695 | 52.3 |
+| 6 | vpn299982459 | 153.164.149.180 | NTT DOCOMO BUSINESS,Inc. | 12 | 17 | 1675 | 51.6 |
+| 7 | vpn725975574 | 60.150.180.220 | SoftBank Mobile Corp. | 40 | 11 | 1330 | 48.6 |
+| 8 | vpn591932658 | 126.78.142.9 | SoftBank Mobile Corp. | 27 | 5 | 1223 | 46.9 |
+| 9 | vpn579347997 | 118.240.129.23 | Sony Network Communications Inc. | 35 | 2 | 1156 | 46.6 |
+| 10 | vpn838701359 | 180.197.101.139 | Chubu Telecommunications Co.,Inc. | 49 | 12 | 2564 | 45.1 |
+| 11 | vpn983949836 | 113.154.84.113 | KDDI CORPORATION | 68 | 7 | 1316 | 37.4 |
+| 12 | vpn683539447 | 61.25.149.161 | JCOM Co., Ltd. | 81 | 14 | 1532 | 32.8 |
