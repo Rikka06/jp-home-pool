@@ -1,10 +1,10 @@
-# JP residential pool, updated 2026-12-18 11:51 CST, sorted by reputation desc
+# JP residential pool, updated 2026-12-18 12:10 CST, sorted by reputation desc
 # Source: VPN Gate public list. Nodes are volunteers' home connections.
 proxies:
-- name: JP家宽-01-Sony-vpn831105538
+- name: JP家宽-01-TOKAI-vpn555001308
   type: openvpn
-  server: 118.240.70.11
-  port: 1329
+  server: 119.83.31.89
+  port: 1459
   proto: tcp
   udp: true
   username: vpn
@@ -80,10 +80,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-02-SoftBank-vpn821863781
+- name: JP家宽-02-NTT-vpn414557377
   type: openvpn
-  server: 60.147.198.161
-  port: 1571
+  server: 119.245.79.18
+  port: 1578
   proto: tcp
   udp: true
   username: vpn
@@ -159,10 +159,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-03-TAMA-vpn584377130
+- name: JP家宽-03-OPTAGE-vpn870799933
   type: openvpn
-  server: 14.14.148.93
-  port: 1822
+  server: 121.81.4.205
+  port: 1480
   proto: tcp
   udp: true
   username: vpn
@@ -238,10 +238,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-04-OPTAGE-vpn438625619
+- name: JP家宽-04-SoftBank-vpn656198840
   type: openvpn
-  server: 101.142.176.201
-  port: 1843
+  server: 219.28.159.229
+  port: 1413
   proto: tcp
   udp: true
   username: vpn
@@ -317,10 +317,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-05-SoftBank-vpn123200954
+- name: JP家宽-05-KDDI-vpn277515539
   type: openvpn
-  server: 60.121.52.130
-  port: 1945
+  server: 106.136.100.245
+  port: 1946
   proto: tcp
   udp: true
   username: vpn
@@ -396,10 +396,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-06-SoftBank-vpn311904526
+- name: JP家宽-06-JCOM-vpn591283439
   type: openvpn
-  server: 60.122.72.195
-  port: 1377
+  server: 210.194.189.199
+  port: 1368
   proto: tcp
   udp: true
   username: vpn
@@ -475,10 +475,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-07-NTT-vpn746263729
+- name: JP家宽-07-SoftBank-vpn444184251
   type: openvpn
-  server: 222.150.22.182
-  port: 1778
+  server: 60.108.64.157
+  port: 1460
   proto: tcp
   udp: true
   username: vpn
@@ -554,10 +554,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-08-NTT-vpn925106395
+- name: JP家宽-08-JCOM-vpn239399759
   type: openvpn
-  server: 153.204.24.23
-  port: 1829
+  server: 49.250.188.175
+  port: 1723
   proto: tcp
   udp: true
   username: vpn
@@ -633,10 +633,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-09-SoftBank-vpn293400493
+- name: JP家宽-09-KDDI-vpn706828378
   type: openvpn
-  server: 126.15.48.113
-  port: 1330
+  server: 106.161.41.4
+  port: 1468
   proto: tcp
   udp: true
   username: vpn
@@ -712,10 +712,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-10-Chubu-vpn847902032
+- name: JP家宽-10-Chubu-vpn557548319
   type: openvpn
-  server: 118.105.178.39
-  port: 1914
+  server: 118.104.229.8
+  port: 1498
   proto: tcp
   udp: true
   username: vpn
@@ -791,10 +791,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-11-Sony-vpn411261914
+- name: JP家宽-11-KDDI-vpn802766799
   type: openvpn
-  server: 219.111.146.176
-  port: 1751
+  server: 175.128.95.93
+  port: 1648
   proto: tcp
   udp: true
   username: vpn
@@ -870,10 +870,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-12-SoftBank-vpn754179755
+- name: JP家宽-12-Internet-vpn732597464
   type: openvpn
-  server: 126.227.61.171
-  port: 1305
+  server: 203.180.76.87
+  port: 1866
   proto: tcp
   udp: true
   username: vpn
@@ -949,10 +949,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-13-KDDI-kanratown
+- name: JP家宽-13-Chubu-vpn585060299
   type: openvpn
-  server: 59.133.158.94
-  port: 992
+  server: 115.37.12.17
+  port: 1512
   proto: tcp
   udp: true
   username: vpn
@@ -1028,10 +1028,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-14-Sony-vpn121310799
+- name: JP家宽-14-KDDI-vpn882137641
   type: openvpn
-  server: 133.114.223.195
-  port: 1519
+  server: 125.55.149.142
+  port: 1648
   proto: tcp
   udp: true
   username: vpn
@@ -1107,10 +1107,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-15-TOKAI-vpn945367046
+- name: JP家宽-15-BIGLOBE-vpn471339954
   type: openvpn
-  server: 42.124.62.102
-  port: 1857
+  server: 119.238.22.178
+  port: 1226
   proto: tcp
   udp: true
   username: vpn
@@ -1186,10 +1186,10 @@ proxies:
 
     '
   dialer-proxy: 前置-日本IEPL
-- name: JP家宽-16-Sony-vpn678504843
+- name: JP家宽-16-Community-vpn805947412
   type: openvpn
-  server: 219.104.84.18
-  port: 1926
+  server: 219.101.23.84
+  port: 1908
   proto: tcp
   udp: true
   username: vpn
