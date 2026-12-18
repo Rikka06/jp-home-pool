@@ -7,7 +7,7 @@ residential ISP bonus), writes jp-home.yaml (Mihomo proxy-provider
 format) sorted by reputation desc. Public nodes only, no credentials.
 Fails without overwriting if too few nodes pass.
 """
-import base64, csv, io, json, math, re, socket, sys, urllib.request
+import base64, csv, io, json, math, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 
@@ -96,6 +96,55 @@ def reputation(r):
         s += 5
     return round(s, 1)
 
+def delay_test(rows):
+    """Real OpenVPN handshake + HTTPS delay via Mihomo, sequential.
+    Returns {hostname: ms or None}. Skipped if MIHOMO_BIN unset/missing."""
+    binpath = os.environ.get("MIHOMO_BIN", "")
+    if not binpath or not os.path.exists(binpath):
+        print("MIHOMO_BIN not set, skipping delay test")
+        return {}
+    proxies = []
+    for r in rows:
+        proxies.append({"name": r["#HostName"], "type": "openvpn", "server": r["_host"],
+                        "port": r["_port"], "proto": "tcp", "udp": True,
+                        "username": "vpn", "password": "vpn", "cipher": "AES-128-CBC",
+                        "data-ciphers": ["AES-128-CBC"], "data-ciphers-fallback": "AES-128-CBC",
+                        "auth": "SHA1", "comp-lzo": "no", "handshake-timeout": 20,
+                        "ca": r["_ca"] + "\n"})
+    cfg = {"mixed-port": 17890, "external-controller": "127.0.0.1:19090",
+           "mode": "rule", "log-level": "warning", "ipv6": False,
+           "dns": {"enable": True, "ipv6": False, "enhanced-mode": "fake-ip",
+                   "nameserver": ["https://8.8.8.8/dns-query"],
+                   "default-nameserver": ["8.8.8.8"]},
+           "proxies": proxies,
+           "proxy-groups": [{"name": "TEST", "type": "select",
+                             "proxies": [r["#HostName"] for r in rows]}],
+           "rules": ["MATCH,TEST"]}
+    with open("/tmp/pool-test.yaml", "w") as f:
+        yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
+    proc = subprocess.Popen([binpath, "-d", "/tmp", "-f", "/tmp/pool-test.yaml"],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    out = {}
+    try:
+        for _ in range(30):
+            try:
+                urllib.request.urlopen("http://127.0.0.1:19090/version", timeout=2)
+                break
+            except Exception:
+                time.sleep(0.5)
+        for r in rows:
+            q = urllib.parse.urlencode({"url": "https://1.1.1.1/cdn-cgi/trace", "timeout": 20000})
+            u = f"http://127.0.0.1:19090/proxies/{urllib.parse.quote(r['#HostName'])}/delay?{q}"
+            try:
+                d = json.loads(urllib.request.urlopen(u, timeout=30).read())
+                out[r["#HostName"]] = d.get("delay")
+            except Exception:
+                out[r["#HostName"]] = None
+            print("delay", r["#HostName"], out[r["#HostName"]])
+    finally:
+        proc.terminate()
+    return out
+
 def main():
     rows = parse(fetch_list())
     rows = [r for r in rows
@@ -116,11 +165,22 @@ def main():
         r["_isp"] = isp
         r["_rep"] = reputation(r)
     head.sort(key=lambda r: -r["_rep"])
+    delays = delay_test(head)
+    if delays:
+        for r in head:
+            r["_delay"] = delays.get(r["#HostName"])
+        usable = [r for r in head if r["_delay"] and r["_delay"] <= 5000]
+        print(f"delay-usable nodes: {len(usable)}/{len(head)}")
+        if len(usable) >= 5:
+            head = usable
+            for r in head:
+                r["_rep"] = round(r["_rep"] - min(20, r["_delay"] / 250), 1)
+            head.sort(key=lambda r: -r["_rep"])
     sel = head[:TOP_N]
     now = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M CST")
     proxies, report = [], [f"# JP home pool report\n\nUpdated: {now}\n",
-                           "| # | node | IP | ISP | sessions | ping | reputation |",
-                           "|---|---|---|---|---|---|---|"]
+                           "| # | node | IP | ISP | sessions | ping | delay_ms | reputation |",
+                           "|---|---|---|---|---|---|---|---|"]
     for i, r in enumerate(sel, 1):
         isp_short = re.sub(r"[^A-Za-z0-9]+", "", (r["_isp"] or "JP").split()[0])[:12] or "JP"
         name = f"JP家宽-{i:02d}-{isp_short}-{r['#HostName']}"
@@ -132,7 +192,7 @@ def main():
             "comp-lzo": "no", "handshake-timeout": 30, "ca": r["_ca"] + "\n",
             "dialer-proxy": "前置-日本IEPL"})
         report.append(f"| {i} | {r['#HostName']} | {r['IP']} | {r['_isp']} | "
-                      f"{r['NumVpnSessions']} | {r['Ping']} | {r['_rep']} |")
+                      f"{r['NumVpnSessions']} | {r['Ping']} | {r.get('_delay') or '-'} | {r['_rep']} |")
         print(name, r["IP"], r["_isp"], "sess", r["NumVpnSessions"], "rep", r["_rep"])
     header = (f"# JP residential pool, updated {now}, sorted by reputation desc\n"
               "# Source: VPN Gate public list. Nodes are volunteers' home connections.\n")
