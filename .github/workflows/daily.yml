@@ -1,0 +1,24 @@
+name: daily-pool
+on:
+  schedule:
+    - cron: "0 1 * * *"   # 09:00 Asia/Shanghai
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python3 generate_pool.py
+      - name: commit if changed
+        run: |
+          git config user.name "pool-bot"
+          git config user.email "pool-bot@users.noreply.github.com"
+          git add jp-home.yaml report.md
+          git diff --cached --quiet || git commit -m "pool: daily refresh $(date -u +%F)"
+          git push
