@@ -164,6 +164,24 @@ def main():
     for r, isp in zip(head, isps):
         r["_isp"] = isp
         r["_rep"] = reputation(r)
+    # ip-api proxy/hosting flags as an extra reputation signal
+    try:
+        payload = json.dumps([{"query": r["IP"], "fields": "query,proxy,hosting,mobile"}
+                              for r in head]).encode()
+        req = urllib.request.Request("http://ip-api.com/batch", data=payload,
+                                     headers={"Content-Type": "application/json"})
+        flags = {d["query"]: d for d in json.loads(urllib.request.urlopen(req, timeout=20).read())}
+        for r in head:
+            f = flags.get(r["IP"], {})
+            r["_proxy"] = bool(f.get("proxy"))
+            if f.get("proxy"):
+                r["_rep"] = round(r["_rep"] - 12, 1)
+            if f.get("hosting"):
+                r["_rep"] = round(r["_rep"] - 25, 1)
+            if f.get("mobile"):
+                r["_rep"] = round(r["_rep"] - 5, 1)
+    except Exception as e:
+        print("ip-api flags skipped:", e)
     head.sort(key=lambda r: -r["_rep"])
     delays = delay_test(head)
     if delays:
