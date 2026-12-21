@@ -1,21 +1,17 @@
 # JP home pool report
 
-Updated: 2026-12-20 13:54 CST
+Updated: 2026-12-21 14:53 CST
 
 | # | node | IP | ISP | sessions | ping | delay_ms | reputation |
 |---|---|---|---|---|---|---|---|
-| 1 | vpn349535414 | 60.84.24.144 | SoftBank Mobile Corp. | 8 | 4 | 1171 | 73.2 |
-| 2 | vpn137374619 | 220.146.39.185 | Asahi Net | 13 | 4 | 1065 | 62.0 |
-| 3 | vpn975520107 | 121.86.50.104 | OPTAGE Inc. | 56 | 2 | 1084 | 60.0 |
-| 4 | vpn579014654 | 114.183.19.32 | NTT DOCOMO BUSINESS,Inc. | 23 | 6 | 1158 | 59.6 |
-| 5 | vpn110457251 | 106.181.1.142 | KDDI CORPORATION | 42 | 26 | 1299 | 57.2 |
-| 6 | vpn666914415 | 14.101.96.233 | KDDI CORPORATION | 16 | 10 | 1134 | 56.8 |
-| 7 | vpn917250768 | 27.94.23.211 | KDDI CORPORATION | 23 | 3 | 1069 | 55.2 |
-| 8 | vpn275348493 | 126.163.155.88 | SoftBank Mobile Corp. | 26 | 4 | 1140 | 54.3 |
-| 9 | vpn352582432 | 126.108.206.232 | SoftBank Mobile Corp. | 73 | 11 | 1188 | 50.7 |
-| 10 | vpn100999266 | 222.14.54.111 | KDDI CORPORATION | 38 | 26 | 1358 | 45.4 |
-| 11 | vpn590702886 | 114.190.203.143 | NTT DOCOMO BUSINESS,Inc. | 33 | 12 | 1271 | 45.1 |
-| 12 | vpn161438706 | 222.2.27.194 | KDDI CORPORATION | 42 | 5 | 1097 | 41.7 |
-| 13 | vpn603665630 | 106.150.173.34 | KDDI CORPORATION | 68 | 3 | 1095 | 40.2 |
-| 14 | vpn743284148 | 124.211.146.144 | KDDI CORPORATION | 38 | 11 | 1175 | 39.7 |
-| 15 | vpn386355559 | 27.127.159.100 | ITEC HANKYU HANSHIN CO.,LTD. | 30 | 50 | 1707 | 31.3 |
+| 1 | vpn200072040 | 126.62.62.220 | SoftBank Mobile Corp. | 42 | 6 | 2100 | 50.0 |
+| 2 | vpn898436612 | 126.124.246.43 | SoftBank Mobile Corp. | 86 | 3 | 1445 | 46.9 |
+| 3 | vpn802343482 | 133.232.190.30 | NTT PC Communications, Inc. | 22 | 16 | 1572 | 43.1 |
+| 4 | vpn397963893 | 121.87.191.88 | OPTAGE Inc. | 62 | 3 | 1803 | 42.8 |
+| 5 | vpn408837075 | 115.38.69.64 | Chubu Telecommunications Co.,Inc. | 40 | 10 | 1826 | 41.3 |
+| 6 | vpn445189996 | 211.124.47.171 | JCOM Co., Ltd. | 23 | 14 | 3101 | 40.6 |
+| 7 | vpn562406530 | 126.36.176.235 | SoftBank Mobile Corp. | 38 | 8 | 1897 | 38.9 |
+| 8 | vpn525742377 | 153.185.220.222 | NTT DOCOMO BUSINESS,Inc. | 54 | 14 | 1543 | 37.7 |
+| 9 | vpn532189985 | 175.177.114.100 | its communications Inc. | 21 | 12 | 1504 | 36.4 |
+| 10 | vpn551324053 | 42.144.229.118 | JCOM Co., Ltd. | 76 | 4 | 2881 | 32.4 |
+| 11 | 2i6 | 103.152.178.63 | Ayao Takata | 92 | 20 | 1762 | 14.1 |
