@@ -1,17 +1,22 @@
 # JP home pool report
 
-Updated: 2026-12-21 14:53 CST
+Updated: 2026-12-22 15:18 CST
 
 | # | node | IP | ISP | sessions | ping | delay_ms | reputation |
 |---|---|---|---|---|---|---|---|
-| 1 | vpn200072040 | 126.62.62.220 | SoftBank Mobile Corp. | 42 | 6 | 2100 | 50.0 |
-| 2 | vpn898436612 | 126.124.246.43 | SoftBank Mobile Corp. | 86 | 3 | 1445 | 46.9 |
-| 3 | vpn802343482 | 133.232.190.30 | NTT PC Communications, Inc. | 22 | 16 | 1572 | 43.1 |
-| 4 | vpn397963893 | 121.87.191.88 | OPTAGE Inc. | 62 | 3 | 1803 | 42.8 |
-| 5 | vpn408837075 | 115.38.69.64 | Chubu Telecommunications Co.,Inc. | 40 | 10 | 1826 | 41.3 |
-| 6 | vpn445189996 | 211.124.47.171 | JCOM Co., Ltd. | 23 | 14 | 3101 | 40.6 |
-| 7 | vpn562406530 | 126.36.176.235 | SoftBank Mobile Corp. | 38 | 8 | 1897 | 38.9 |
-| 8 | vpn525742377 | 153.185.220.222 | NTT DOCOMO BUSINESS,Inc. | 54 | 14 | 1543 | 37.7 |
-| 9 | vpn532189985 | 175.177.114.100 | its communications Inc. | 21 | 12 | 1504 | 36.4 |
-| 10 | vpn551324053 | 42.144.229.118 | JCOM Co., Ltd. | 76 | 4 | 2881 | 32.4 |
-| 11 | 2i6 | 103.152.178.63 | Ayao Takata | 92 | 20 | 1762 | 14.1 |
+| 1 | vpn147580804 | 60.99.101.110 | SoftBank Mobile Corp. | 34 | 8 | 1298 | 73.0 |
+| 2 | vpn739863098 | 101.111.161.173 | its communications Inc. | 2 | 3 | 1068 | 57.2 |
+| 3 | vpn698203796 | 126.48.211.124 | SoftBank Mobile Corp. | 33 | 11 | 1142 | 56.6 |
+| 4 | vpn591283439 | 210.194.189.199 | JCOM Co., Ltd. | 55 | 21 | 1287 | 53.3 |
+| 5 | vpn119456018 | 60.129.90.182 | SoftBank Mobile Corp. | 41 | 4 | 3052 | 51.7 |
+| 6 | vpn221983504 | 125.29.103.65 | KDDI CORPORATION | 69 | 7 | 1101 | 50.2 |
+| 7 | vpn851081503 | 221.71.231.160 | SoftBank Mobile Corp. | 32 | 5 | 1103 | 49.2 |
+| 8 | vpn390088297 | 114.181.167.143 | NTT DOCOMO BUSINESS,Inc. | 86 | 5 | 1037 | 48.7 |
+| 9 | vpn914058380 | 60.109.54.100 | SoftBank Mobile Corp. | 29 | 15 | 1218 | 48.5 |
+| 10 | vpn521965128 | 113.145.220.179 | KDDI CORPORATION | 18 | 25 | 1344 | 45.8 |
+| 11 | vpn606620804 | 220.57.78.50 | SoftBank Mobile Corp. | 31 | 4 | 1123 | 45.8 |
+| 12 | vpn692840237 | 126.208.66.140 | SoftBank Mobile Corp. | 49 | 7 | 1585 | 36.8 |
+| 13 | vpn167227310 | 61.7.69.137 | NetComBB Co.,Ltd. | 40 | 21 | 1998 | 33.5 |
+| 14 | vpn591509589 | 113.154.67.10 | KDDI CORPORATION | 71 | 6 | 1179 | 31.6 |
+| 15 | vpn458309789 | 123.48.51.123 | Chubu Telecommunications Co.,Inc. | 82 | 6 | 2246 | 29.9 |
+| 16 | 2i6 | 103.152.178.63 | Ayao Takata | 102 | 20 | 1241 | 14.8 |
