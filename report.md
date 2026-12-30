@@ -1,22 +1,22 @@
 # JP home pool report
 
-Updated: 2026-12-29 15:53 CST
+Updated: 2026-12-30 15:38 CST
 
 | # | node | IP | ISP | sessions | ping | delay_ms | reputation |
 |---|---|---|---|---|---|---|---|
-| 1 | vpn579825434 | 118.18.176.197 | NTT DOCOMO BUSINESS Inc | 9 | 3 | 1137 | 67.9 |
-| 2 | vpn151676033 | 60.96.58.251 | SoftBank Corp. | 13 | 5 | 1152 | 64.1 |
-| 3 | vpn831105538 | 118.240.70.11 | Sony Network Communications Inc. | 10 | 3 | 1104 | 63.4 |
-| 4 | vpn667861253 | 59.136.199.164 | KDDI CORPORATION | 73 | 7 | 1159 | 60.7 |
-| 5 | vpn365690426 | 180.53.69.80 | NTT DOCOMO BUSINESS Inc | 74 | 7 | 1195 | 57.8 |
-| 6 | vpn464496826 | 126.108.192.48 | SoftBank Corp. | 67 | 17 | 1213 | 51.5 |
-| 7 | vpn917250768 | 27.94.23.211 | KDDI CORPORATION | 58 | 3 | 1064 | 50.8 |
-| 8 | vpn311904526 | 60.122.72.195 | SoftBank Corp. | 83 | 6 | 1184 | 48.9 |
-| 9 | vpn223473667 | 60.140.80.223 | SoftBank Corp. | 24 | 16 | 1209 | 48.2 |
-| 10 | vpn892785171 | 110.67.13.220 | Sony Network Communications Inc. | 52 | 7 | 1828 | 47.5 |
-| 11 | vpn844377174 | 126.130.174.229 | SoftBank Corp. | 17 | 2 | 1150 | 45.0 |
-| 12 | vpn109653562 | 144.91.151.96 | Asahikawa Cable Television Co., Ltd. | 2 | 27 | 2576 | 44.5 |
-| 13 | vpn825186256 | 14.101.10.239 | KDDI CORPORATION | 102 | 12 | 1177 | 43.4 |
-| 14 | vpn934350931 | 106.159.47.126 | KDDI CORPORATION | 57 | 18 | 1232 | 41.2 |
-| 15 | vpn744032933 | 90.149.85.59 | Sony Network Communications Inc. | 74 | 2 | 1096 | 38.9 |
-| 16 | vpn619352566 | 39.111.1.5 | Sony Network Communications Inc. | 89 | 3 | 1092 | 30.6 |
+| 1 | vpn942380032 | 126.120.179.93 | SoftBank Corp. | 32 | 4 | 1132 | 77.7 |
+| 2 | vpn475858293 | 153.135.6.164 | NTT DOCOMO BUSINESS Inc | 46 | 5 | 1178 | 66.6 |
+| 3 | vpn937535760 | 126.60.236.179 | SoftBank Corp. | 38 | 3 | 1163 | 65.0 |
+| 4 | vpn127203103 | 121.81.60.205 | OPTAGE Inc. | 70 | 4 | 1139 | 62.8 |
+| 5 | vpn747396066 | 106.177.161.112 | KDDI CORPORATION | 40 | 4 | 1096 | 60.7 |
+| 6 | vpn211241056 | 153.232.66.195 | NTT DOCOMO BUSINESS Inc | 46 | 5 | 1076 | 58.3 |
+| 7 | vpn161178224 | 60.115.74.141 | SoftBank Corp. | 39 | 4 | 1187 | 56.3 |
+| 8 | vpn182009234 | 180.12.202.243 | NTT DOCOMO BUSINESS Inc | 34 | 14 | 1251 | 55.0 |
+| 9 | vpn519380097 | 126.23.195.153 | SoftBank Corp. | 34 | 13 | 1273 | 53.7 |
+| 10 | vpn389920673 | 42.127.209.238 | TOKAI Communications Corporation | 34 | 24 | 1368 | 51.8 |
+| 11 | vpn275348493 | 126.163.155.88 | SoftBank Corp. | 83 | 3 | 1170 | 49.8 |
+| 12 | vpn109653562 | 144.91.151.96 | Asahikawa Cable Television Co., Ltd. | 3 | 33 | 1405 | 49.4 |
+| 13 | vpn603665630 | 106.150.173.34 | KDDI CORPORATION | 73 | 3 | 1063 | 48.9 |
+| 14 | vpn756250316 | 60.71.208.58 | SoftBank Corp. | 59 | 4 | 4384 | 48.3 |
+| 15 | vpn644161234 | 27.91.151.160 | KDDI CORPORATION | 87 | 3 | 1578 | 46.7 |
+| 16 | vpn535506796 | 106.139.165.4 | KDDI CORPORATION | 42 | 3 | 1069 | 43.0 |
