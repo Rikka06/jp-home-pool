@@ -1,22 +1,22 @@
 # JP home pool report
 
-Updated: 2027-01-01 15:53 CST
+Updated: 2027-01-02 15:31 CST
 
 | # | node | IP | ISP | sessions | ping | delay_ms | reputation |
 |---|---|---|---|---|---|---|---|
-| 1 | vpn844197835 | 180.198.12.155 | Chubu Telecommunications Company Inc | 38 | 7 | 1260 | 70.8 |
-| 2 | vpn284450516 | 153.196.215.22 | NTT DOCOMO BUSINESS Inc | 22 | 8 | 1247 | 66.7 |
-| 3 | vpn397486296 | 126.117.243.187 | SoftBank Corp. | 27 | 4 | 1175 | 65.9 |
-| 4 | vpn411772699 | 111.217.125.30 | Sony Network Communications Inc. | 17 | 4 | 1139 | 65.6 |
-| 5 | vpn388409291 | 126.79.74.58 | SoftBank Corp. | 33 | 10 | 1259 | 65.5 |
-| 6 | vpn393802235 | 115.38.103.41 | Chubu Telecommunications Company Inc | 30 | 4 | 1166 | 64.5 |
-| 7 | vpn665363301 | 126.214.226.73 | SoftBank Corp. | 66 | 10 | 1292 | 62.1 |
-| 8 | vpn775308708 | 219.115.196.4 | JCOM Co., Ltd. | 67 | 20 | 1655 | 62.0 |
-| 9 | vpn316533138 | 59.138.185.144 | KDDI CORPORATION | 36 | 2 | 1124 | 61.4 |
-| 10 | vpn815715390 | 126.61.180.244 | SoftBank Corp. | 45 | 22 | 2479 | 60.3 |
-| 11 | vpn730766452 | 126.117.219.154 | SoftBank Corp. | 74 | 4 | 1659 | 59.2 |
-| 12 | vpn905524612 | 180.200.18.11 | STARCAT Co . LTD | 23 | 16 | 1198 | 58.5 |
-| 13 | vpn781255925 | 153.195.119.232 | NTT DOCOMO BUSINESS Inc | 55 | 8 | 1350 | 57.5 |
-| 14 | vpn917250768 | 27.94.23.211 | KDDI CORPORATION | 56 | 3 | 1149 | 56.9 |
-| 15 | vpn430037582 | 175.129.226.5 | KDDI CORPORATION | 0 | 9 | 1229 | 54.9 |
-| 16 | vpn203467233 | 152.117.147.253 | Sony Network Communications Inc. | 48 | 5 | 1153 | 53.1 |
+| 1 | vpn831355177 | 126.107.121.209 | SoftBank Corp. | 26 | 7 | 1449 | 74.1 |
+| 2 | vpn600849538 | 119.239.106.128 | BIGLOBE Inc. | 43 | 6 | 1374 | 68.1 |
+| 3 | vpn906384988 | 36.52.111.109 | STNet Incorporated | 44 | 5 | 1399 | 67.3 |
+| 4 | vpn457280923 | 126.224.139.122 | SoftBank Corp. | 58 | 7 | 1427 | 66.5 |
+| 5 | vpn970034535 | 115.36.169.145 | Chubu Telecommunications Company Inc | 4 | 15 | 1513 | 60.6 |
+| 6 | vpn665363301 | 126.214.226.73 | SoftBank Corp. | 72 | 10 | 1465 | 59.7 |
+| 7 | vpn696208175 | 180.1.251.12 | NTT DOCOMO BUSINESS Inc | 33 | 8 | 1375 | 58.8 |
+| 8 | vpn785696764 | 125.195.91.14 | BIGLOBE Inc. | 41 | 6 | 1338 | 57.3 |
+| 9 | vpn986036793 | 60.95.2.247 | SoftBank Corp. | 15 | 4 | 1365 | 56.7 |
+| 10 | vpn813344574 | 210.20.179.124 | JCOM Co., Ltd. | 36 | 20 | 2027 | 54.4 |
+| 11 | vpn223114256 | 126.108.81.140 | SoftBank Corp. | 73 | 5 | 1864 | 54.2 |
+| 12 | vpn425545010 | 158.199.108.129 | COMMUNITY NETWORK CENTER INCORPORATED | 54 | 10 | 1403 | 52.7 |
+| 13 | vpn303653869 | 61.211.0.103 | Sony Network Communications Inc. | 41 | 39 | 4940 | 48.9 |
+| 14 | vpn752468389 | 175.128.174.15 | KDDI CORPORATION | 47 | 24 | 1601 | 48.0 |
+| 15 | vpn113368656 | 125.14.182.207 | JCOM Co., Ltd. | 46 | 17 | 1675 | 41.3 |
+| 16 | vpn156555613 | 106.156.229.156 | KDDI CORPORATION | 75 | 10 | 1426 | 36.3 |
